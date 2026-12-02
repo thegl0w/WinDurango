@@ -91,7 +91,7 @@ WinDurango is an Xbox One Translation Layer which allows you to play various ERA
 
  - Sonic Mania - Playable
  - Minecraft: Xbox One Edition (version 1.2.0.0) - Playable
- - Minecraft: Xbox One Edition (versions 1.61.X.X) - Boots
+ - Minecraft: Xbox One Edition (versions 1.61.X.X) - Playable (in a branch)
  - LIMBO - Playable
  - Forza Horizon 2 and it's variants - Boots
  - Forza Motorsport 5 - Boots
