@@ -91,7 +91,7 @@ WinDurango is an Xbox One Translation Layer which allows you to play various ERA
 
  - Sonic Mania - Playable
  - Minecraft: Xbox One Edition (version 1.2.0.0) - Playable
- - Minecraft: Xbox One Edition (versions 1.61.X.X) - Playable (in a branch)
+  - Minecraft: Xbox One Edition (versions 1.61.X.X) - Playable in this fork's [`fix/kinect-runtime-optional`](https://github.com/thegl0w/WinDurango/tree/fix/kinect-runtime-optional) branch (not upstream; upstream: Boots)
  - LIMBO - Playable
  - Forza Horizon 2 and it's variants - Boots
  - Forza Motorsport 5 - Boots
@@ -158,7 +158,7 @@ WinDurango does not have a fixed and correct minimum requirements list, as some 
 <!-- ROADMAP -->
 ## Roadmap
 
-- [ ] Get Minecraft: Xbox One Edition (versions 1.61.X.X) to a playable state
+- [X] Get Minecraft: Xbox One Edition (versions 1.61.X.X) to a playable state
 - [ ] Get Forza Horizon 2 and it's variants to a playable state
 - [ ] Get Forza Motorsport 5 to a playable state
 - [ ] Get Peggle 2 to a playable state
